@@ -1,15 +1,12 @@
-# MATHANKUMAR K — GitHub Profile Setup
+# MATHANKUMAR K — Space Rocket GitHub Profile
 
 ## What this setup does
 
-`.github/workflows/profile.yml` runs `Platane/snk/svg-only@v3` using your real GitHub contribution calendar (`GITHUB_TOKEN`) and commits:
+`scripts/generate_profile.py` queries the GitHub GraphQL API using `GITHUB_TOKEN` and renders your real 53-week contribution calendar into `./assets/rocket-contrib.svg` with a subtle space rocket animation.
 
-- `dist/github-contribution-grid-snake.svg` (light mode)
-- `dist/github-contribution-grid-snake-dark.svg` (dark mode)
+## Workflow
 
-## Schedule & Manual Run
-
-The workflow runs:
+`.github/workflows/profile.yml` runs:
 - Automatically every day at `18:00 UTC`
-- Manually anytime from **Actions → Generate Contribution Snake → Run workflow**
-- Automatically when `.github/workflows/profile.yml` is pushed to `main`
+- Manually via **Actions → Update Space Rocket Contribution Graph → Run workflow**
+- Automatically when `scripts/generate_profile.py` or `.github/workflows/profile.yml` is pushed to `main`

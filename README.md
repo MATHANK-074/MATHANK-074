@@ -13,7 +13,13 @@ right now → building AI + full-stack projects, improving DSA, and exploring co
 
 ---
 
-### 🔧 tools i work with
+<p align="center">
+  <img src="./assets/rocket-contrib.svg" alt="Real GitHub contribution activity with space rocket" width="100%" />
+</p>
+
+---
+
+### 🔧 Tools I Work With
 
 **languages**  
 Python · Java · JavaScript
@@ -29,31 +35,13 @@ Machine Learning · Deep Learning · Computer Vision
 
 ---
 
-### 📊 stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=MATHANK-074&theme=github-dark-blue&hide_border=true" alt="MATHANK-074 GitHub Streak" />
-</p>
-
----
-
-### 🐍 contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./dist/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake" src="./dist/github-contribution-grid-snake-dark.svg" />
-</picture>
-
----
-
-### 📚 what i'm learning
+### 📚 Currently Learning
 
 DSA · Computer Vision · Machine Learning · MERN Stack · AI Systems
 
 ---
 
-### 🚀 featured work
+### 🚀 Featured Projects
 
 - **[CROP-CARE-CREW](https://github.com/MATHANK-074/CROP-CARE-CREW)** — Smart livestock and farm intelligence platform.
 - **[AI Vision Weld](https://github.com/MATHANK-074/VisionWeld-AI)** — Computer vision based welding inspection.
@@ -62,7 +50,7 @@ DSA · Computer Vision · Machine Learning · MERN Stack · AI Systems
 
 ---
 
-### 🏆 achievements
+### 🏆 Achievements
 
 - Hackathon winner
 - First prize — CROP CARE CREW project presentation
@@ -71,6 +59,6 @@ DSA · Computer Vision · Machine Learning · MERN Stack · AI Systems
 
 ---
 
-### 🔗 connect
+### 🔗 Connect
 
 [GitHub](https://github.com/MATHANK-074) · [LinkedIn](https://www.linkedin.com/in/mathankumar-k-438834348/) · [Email](mailto:mathankumark.28aid@gmail.com)
