@@ -6,9 +6,14 @@
 
 <br />
 
+<!-- PROJECTS:START -->
 <a href="https://github.com/MATHANK-074?tab=repositories">
-  <img src="./assets/projects-card.svg" alt="Featured Projects List" width="100%" />
+  <img src="./assets/projects-header.svg" alt="Starred Projects List" width="100%" />
 </a>
+<br />
+<a href="https://github.com/MATHANK-074/CROP-CARE-CREW"><img src="./assets/project-0.svg" alt="CROP-CARE-CREW" width="49%" /></a>
+<a href="https://github.com/MATHANK-074/REAL_TIME_HEALTHCARE_ANALYSIS_IN_RURAL_AREAS"><img src="./assets/project-1.svg" alt="REAL_TIME_HEALTHCARE_ANALYSIS_IN_RURAL_AREAS" width="49%" /></a>
+<!-- PROJECTS:END -->
 
 <br />
 

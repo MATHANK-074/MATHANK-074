@@ -395,84 +395,122 @@ def render_header_card(user: dict, subtitle: str, avatar_uri: str | None) -> str
 """
 
 
-def render_projects_card(user: dict) -> str:
+def render_projects_header(count: int) -> str:
+    width, height = 860, 56
+    label = "1 starred project" if count == 1 else f"{count} starred projects"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Starred projects header">
+  {card_shell_defs("prjh")}
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#prjh-bg)" stroke="url(#prjh-border)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#prjh-glow-blue)"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#prjh-glow-green)"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#prjh-glow-purple)"/>
+  <text x="28" y="33" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="0.8">PROJECTS.LIST</text>
+  <text x="164" y="33" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">./projects.sh --starred</text>
+  <text x="832" y="33" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">{esc(label)}</text>
+</svg>
+"""
+
+
+def render_single_project_card(repo: dict, idx: int) -> str:
+    width, height = 422, 176
+    uid = f"prj{idx}"
+    raw_name = repo.get("name", "project")
+    short_bar_name = truncate(raw_name, 30)
+    short_title = truncate(raw_name, 25)
+    desc = truncate(repo.get("description") or "No description provided.", 48)
+    stars = int(repo.get("stargazerCount", 0))
+    updated_str = relative_time(repo.get("updatedAt", ""))
+
+    primary = repo.get("primaryLanguage") or {"name": "Code", "color": "#38bdf8"}
+    lang_name = primary.get("name", "Code")
+    lang_color = primary.get("color") or "#38bdf8"
+
+    edges = repo.get("languages", {}).get("edges", [])
+    total_size = max(1, int(repo.get("languages", {}).get("totalSize", 1)))
+    pct = round((edges[0]["size"] / total_size) * 100) if edges else 100
+    pct = max(1, min(100, pct))
+
+    circ = 2 * math.pi * 20
+    dash = circ * (pct / 100.0)
+    rest = circ - dash
+    cx, cy = 360, 106
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{esc(raw_name)}">
+  {card_shell_defs(uid)}
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#{uid}-bg)" stroke="url(#{uid}-border)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#{uid}-glow-blue)"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#{uid}-glow-green)"/>
+  <rect x="1" y="1" width="{width - 2}" height="{height - 2}" rx="14" fill="url(#{uid}-glow-purple)"/>
+  <rect x="8" y="8" width="{width - 16}" height="{height - 16}" rx="11" fill="#0b1322" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
+  <line x1="8" y1="36" x2="{width - 8}" y2="36" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="22" cy="22" r="2.2" fill="#475569"/>
+  <text x="32" y="26" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">{esc(short_bar_name)}</text>
+  <circle cx="{width - 22}" cy="22" r="3" fill="#22c55e"/>
+
+  <text x="24" y="68" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14.5" font-weight="800">{esc(short_title)}</text>
+  <text x="24" y="90" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">{esc(desc)}</text>
+
+  <rect x="24" y="112" width="{max(64, len(lang_name) * 7 + 22)}" height="22" rx="11" fill="#111c30" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="{24 + max(64, len(lang_name) * 7 + 22) / 2:.1f}" y="127" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">{esc(lang_name)}</text>
+
+  <text x="24" y="156" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">{stars}</tspan>   <tspan fill="#64748b">updated {esc(updated_str)}</tspan></text>
+
+  <circle cx="{cx}" cy="{cy}" r="20" fill="none" stroke="#1e293b" stroke-width="5"/>
+  <circle cx="{cx}" cy="{cy}" r="20" fill="none" stroke="{esc(lang_color)}" stroke-width="5"
+          stroke-dasharray="{dash:.1f} {rest:.1f}" stroke-linecap="round"
+          transform="rotate(-90 {cx} {cy})"/>
+  <text x="{cx}" y="{cy + 4}" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">{pct}%</text>
+</svg>
+"""
+
+
+def get_starred_repos(user: dict) -> list[dict]:
     repos = [r for r in user.get("repositories", {}).get("nodes", []) if not r.get("isPrivate")]
-    # Prioritize most-starred repos, breaking ties by most recently updated
     login_lower = user.get("login", USERNAME_DEFAULT).lower()
     non_profile = [r for r in repos if r.get("name", "").lower() != login_lower]
     pool = non_profile or repos
-    pool.sort(key=lambda r: (int(r.get("stargazerCount", 0)), r.get("updatedAt", "")), reverse=True)
-    featured = pool
+    starred = [r for r in pool if int(r.get("stargazerCount", 0)) > 0]
+    if not starred:
+        starred = pool[:2]
+    starred.sort(key=lambda r: (int(r.get("stargazerCount", 0)), r.get("updatedAt", "")), reverse=True)
+    return starred
 
-    rows = max(1, math.ceil(len(featured) / 2))
-    width = 860
-    row_step = 182
-    height = 64 + rows * row_step + 20
 
-    subcards = []
-    for idx, repo in enumerate(featured):
-        col = idx % 2
-        row = idx // 2
-        sx = 30 + col * 408
-        sy = 64 + row * row_step
-        sw, sh = 392, 168
+def update_readme_projects(readme_path: Path, starred: list[dict], username: str) -> None:
+    if not readme_path.exists():
+        return
+    text = readme_path.read_text(encoding="utf-8")
+    start_marker = "<!-- PROJECTS:START -->"
+    end_marker = "<!-- PROJECTS:END -->"
+    if start_marker not in text or end_marker not in text:
+        return
 
-        raw_name = repo.get("name", "project")
-        short_bar_name = truncate(raw_name, 28)
-        short_title = truncate(raw_name, 23)
-        desc = truncate(repo.get("description") or "No description provided.", 48)
-        stars = int(repo.get("stargazerCount", 0))
-        updated_str = relative_time(repo.get("updatedAt", ""))
+    lines = [
+        f'<a href="https://github.com/{esc(username)}?tab=repositories">',
+        '  <img src="./assets/projects-header.svg" alt="Starred Projects List" width="100%" />',
+        "</a>",
+        "<br />",
+    ]
+    for i in range(0, len(starred), 2):
+        row_items = []
+        for offset in range(2):
+            idx = i + offset
+            if idx >= len(starred):
+                break
+            repo = starred[idx]
+            name = repo.get("name", "project")
+            url = repo.get("url") or f"https://github.com/{username}/{name}"
+            row_items.append(
+                f'<a href="{esc(url)}"><img src="./assets/project-{idx}.svg" alt="{esc(name)}" width="49%" /></a>'
+            )
+        lines.append(" ".join(row_items))
+        if i + 2 < len(starred):
+            lines.append("<br />")
 
-        primary = repo.get("primaryLanguage") or {"name": "Code", "color": "#38bdf8"}
-        lang_name = primary.get("name", "Code")
-        lang_color = primary.get("color") or "#38bdf8"
-
-        edges = repo.get("languages", {}).get("edges", [])
-        total_size = max(1, int(repo.get("languages", {}).get("totalSize", 1)))
-        pct = round((edges[0]["size"] / total_size) * 100) if edges else 100
-        pct = max(1, min(100, pct))
-
-        # Donut ring math (r=20 -> circumference = 2 * pi * 20 ≈ 125.66)
-        circ = 2 * math.pi * 20
-        dash = circ * (pct / 100.0)
-        rest = circ - dash
-        cx, cy = sx + 332, sy + 100
-
-        subcards.append(f"""
-  <g>
-    <rect x="{sx}" y="{sy}" width="{sw}" height="{sh}" rx="12" fill="#0b1322" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
-    <line x1="{sx}" y1="{sy + 28}" x2="{sx + sw}" y2="{sy + 28}" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="{sx + 14}" cy="{sy + 14}" r="2.2" fill="#475569"/>
-    <text x="{sx + 24}" y="{sy + 18}" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">{esc(short_bar_name)}</text>
-    <circle cx="{sx + sw - 14}" cy="{sy + 14}" r="3" fill="#22c55e"/>
-
-    <text x="{sx + 18}" y="{sy + 62}" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">{esc(short_title)}</text>
-    <text x="{sx + 18}" y="{sy + 84}" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">{esc(desc)}</text>
-
-    <rect x="{sx + 18}" y="{sy + 106}" width="{max(64, len(lang_name) * 7 + 22)}" height="22" rx="11" fill="#111c30" stroke="#1e3a5f" stroke-width="1"/>
-    <text x="{sx + 18 + max(64, len(lang_name) * 7 + 22) / 2:.1f}" y="{sy + 121}" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">{esc(lang_name)}</text>
-
-    <text x="{sx + 18}" y="{sy + 150}" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">{stars}</tspan>   <tspan fill="#64748b">updated {esc(updated_str)}</tspan></text>
-
-    <circle cx="{cx}" cy="{cy}" r="20" fill="none" stroke="#1e293b" stroke-width="5"/>
-    <circle cx="{cx}" cy="{cy}" r="20" fill="none" stroke="{esc(lang_color)}" stroke-width="5"
-            stroke-dasharray="{dash:.1f} {rest:.1f}" stroke-linecap="round"
-            transform="rotate(-90 {cx} {cy})"/>
-    <text x="{cx}" y="{cy + 4}" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">{pct}%</text>
-  </g>""")
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Featured projects list">
-  {card_shell_defs("prj")}
-  {card_shell_rects("prj", width, height)}
-
-  <text x="34" y="42" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">PROJECTS.LIST</text>
-  <text x="168" y="42" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">./projects.sh --all</text>
-  <text x="826" y="42" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">{len(featured)} projects</text>
-
-  {''.join(subcards)}
-</svg>
-"""
+    replacement = f"{start_marker}\n" + "\n".join(lines) + f"\n{end_marker}"
+    before = text.split(start_marker, 1)[0]
+    after = text.split(end_marker, 1)[1]
+    readme_path.write_text(before + replacement + after, encoding="utf-8")
 
 
 def render_rocket_contrib(user: dict) -> str:
@@ -753,17 +791,26 @@ def main() -> None:
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    # Remove stale individual project SVGs before regenerating
+    for old_file in out_dir.glob("project-*.svg"):
+        old_file.unlink()
+
+    starred = get_starred_repos(user)
     outputs = {
         "header-card.svg": render_header_card(user, args.subtitle, avatar_uri),
-        "projects-card.svg": render_projects_card(user),
+        "projects-header.svg": render_projects_header(len(starred)),
         "rocket-contrib.svg": render_rocket_contrib(user),
         "profile-signal.svg": render_profile_signal(user),
         "footer-card.svg": render_footer_card(args.username),
     }
+    for idx, repo in enumerate(starred):
+        outputs[f"project-{idx}.svg"] = render_single_project_card(repo, idx)
 
     for filename, content in outputs.items():
         (out_dir / filename).write_text(content, encoding="utf-8")
         print(f"Generated {out_dir / filename}")
+
+    update_readme_projects(Path("README.md"), starred, args.username)
 
 
 if __name__ == "__main__":
