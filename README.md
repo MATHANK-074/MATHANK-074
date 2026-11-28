@@ -1,82 +1,79 @@
-### MATHANKUMAR K
-`AI & Data Science` · `Kongu Engineering College (2024 – Present)`
+## Mathankumar K
 
-```text
-ROLE       AI Engineer / MERN Stack Developer
-FOCUS      Machine Learning • Deep Learning • Computer Vision • Full Stack
-STACK      Python • TensorFlow • PyTorch • React • Node.js • FastAPI
-STATUS     Open to Internships & Collaborations
-LOCATION   India
-```
+Pre-final-year Artificial Intelligence & Data Science student at Kongu Engineering College, India.  
+Aspiring AI Engineer and MERN Stack Developer — focused on AI systems, computer vision, and full-stack web applications.
 
-[GitHub](https://github.com/MATHANK-074) · [LinkedIn](https://www.linkedin.com/in/mathankumar-k-438834348/) · [mathankumark.28aid@gmail.com](mailto:mathankumark.28aid@gmail.com)
+<sub>Open to internships and collaborations · <a href="https://github.com/MATHANK-074">GitHub</a> · <a href="https://www.linkedin.com/in/mathankumar-k-438834348/">LinkedIn</a> · <a href="mailto:mathankumark.28aid@gmail.com">mathankumark.28aid@gmail.com</a></sub>
 
 ---
 
-#### About
+### About
 
-Pre-final-year Artificial Intelligence and Data Science student with hands-on experience in Machine Learning, Deep Learning, Computer Vision, and Full Stack Development. I build AI applications and full-stack systems using Python, TensorFlow, PyTorch, React, Node.js, and FastAPI, focusing on practical intelligent systems that solve real-world problems.
+I study Artificial Intelligence and Data Science and learn primarily by building end-to-end systems. My work sits between applied machine learning—training models with TensorFlow, PyTorch, and OpenCV—and building the React, Node.js, and FastAPI backends that put those models to practical use.
 
 ---
 
-#### Activity Monitor
+### GitHub Activity
 
 <p align="center">
-  <img src="./assets/activity-monitor.svg" alt="GitHub Developer Activity Monitor" width="100%" />
+  <img src="./assets/activity-monitor.svg" alt="Real GitHub contribution activity" width="100%" />
 </p>
 
 <details>
-<summary><code>3D Contribution Profile (github-profile-3d-contrib)</code></summary>
+<summary>3D Contribution Graph (updated daily via github-profile-3d-contrib)</summary>
 <br />
 <p align="center">
   <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Real GitHub 3D contribution graph" width="100%" />
 </p>
 </details>
 
----
-
-#### Selected Projects
-
-```text
-01 / CROP-CARE-CREW
-```
-Smart livestock and farm intelligence platform.  
-`MERN` · `FastAPI` · `Machine Learning` · `Tailwind` · `Vite` — [Repository](https://github.com/MATHANK-074/CROP-CARE-CREW)
-
-```text
-02 / AI VISION WELD
-```
-Computer vision based weld inspection system.  
-`Python` · `OpenCV` · `Deep Learning` · `Computer Vision` — [Repository](https://github.com/MATHANK-074/VisionWeld-AI)
-
-```text
-03 / HEALTHCARE CYBERSECURITY SYSTEM
-```
-Multimodal healthcare authentication with face and voice verification and role-based access control.  
-`OpenCV` · `TensorFlow` · `RBAC`
-
-```text
-04 / SMART FARMING ASSISTANT
-```
-AI-powered agriculture assistant for crop recommendation, plant disease detection, fertilizer recommendation, pest management, and ESP32 sensor integration.  
-`Python` · `Machine Learning` · `Computer Vision` · `ESP32`
-
----
-
-#### Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| `AI / ML` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" height="18" align="absmiddle" /> Python · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="18" height="18" align="absmiddle" /> TensorFlow · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="18" height="18" align="absmiddle" /> PyTorch · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="18" height="18" align="absmiddle" /> OpenCV |
-| `Frontend` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="18" height="18" align="absmiddle" /> React · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="18" height="18" align="absmiddle" /> HTML · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="18" height="18" align="absmiddle" /> CSS · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="18" height="18" align="absmiddle" /> Tailwind |
-| `Backend` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="18" height="18" align="absmiddle" /> Node.js · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="18" height="18" align="absmiddle" /> Express · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="18" height="18" align="absmiddle" /> FastAPI |
-| `Database` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="18" height="18" align="absmiddle" /> MongoDB · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="18" height="18" align="absmiddle" /> MySQL · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="18" height="18" align="absmiddle" /> PostgreSQL |
-| `Tools` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="18" height="18" align="absmiddle" /> Git · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="18" height="18" align="absmiddle" /> GitHub · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="18" height="18" align="absmiddle" /> Docker · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="18" height="18" align="absmiddle" /> VS Code |
-
----
-
-#### Stats
-
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=MATHANK-074&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </p>
+
+---
+
+### Projects
+
+**[CROP-CARE-CREW](https://github.com/MATHANK-074/CROP-CARE-CREW)**  
+Smart livestock and farm intelligence platform.  
+<sub>MERN · FastAPI · Machine Learning</sub>
+
+**[AI Vision Weld](https://github.com/MATHANK-074/VisionWeld-AI)**  
+Computer vision based welding inspection system.  
+<sub>Python · OpenCV · Deep Learning</sub>
+
+**Healthcare Cybersecurity System**  
+Cybersecurity-focused healthcare project combining face and voice authentication with role-based access control.  
+<sub>OpenCV · TensorFlow · RBAC</sub>
+
+**Smart Farming Assistant**  
+AI-assisted crop and farming decision support system covering crop recommendation, plant disease detection, fertilizer and pest management, and ESP32 sensor integration.  
+<sub>Python · Machine Learning · Computer Vision · ESP32</sub>
+
+---
+
+### Tech Stack
+
+- **Languages:** Python · Java · JavaScript
+- **AI / ML:** TensorFlow · PyTorch · OpenCV · Machine Learning · Computer Vision
+- **Full Stack:** React · Node.js · Express · FastAPI
+- **Databases:** MongoDB · MySQL · PostgreSQL
+- **Tools:** Git · GitHub · Docker · VS Code
+
+---
+
+### Achievements
+
+- Hackathon winner
+- First prize for CROP CARE CREW project presentation
+- 250+ LeetCode problems solved
+- Deep Learning certificate — HCL Technologies
+
+---
+
+### Connect
+
+- GitHub: [github.com/MATHANK-074](https://github.com/MATHANK-074)
+- LinkedIn: [linkedin.com/in/mathankumar-k-438834348](https://www.linkedin.com/in/mathankumar-k-438834348/)
+- Email: [mathankumark.28aid@gmail.com](mailto:mathankumark.28aid@gmail.com)

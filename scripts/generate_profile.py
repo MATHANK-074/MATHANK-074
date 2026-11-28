@@ -143,7 +143,7 @@ def render_activity_monitor(calendar: dict, username: str) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="Developer Activity Monitor">
   <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
 
-  <text x="{start_x:.1f}" y="28" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.8">GITHUB ACTIVITY // {username.upper()}</text>
+  <text x="{start_x:.1f}" y="28" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Contribution Activity — {username.lower()}</text>
   <text x="{start_x + grid_w:.1f}" y="28" text-anchor="end" fill="#c9d1d9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">{total_contribs} contributions (last 12 months)</text>
   <line x1="{start_x:.1f}" y1="39" x2="{start_x + grid_w:.1f}" y2="39" stroke="#21262d" stroke-width="1"/>
 
