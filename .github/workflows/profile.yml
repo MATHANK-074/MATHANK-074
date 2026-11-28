@@ -1,4 +1,4 @@
-name: Update Animated GitHub Profile
+name: Update GitHub Profile Activity
 
 on:
   schedule:
@@ -21,28 +21,33 @@ jobs:
       - name: Checkout profile repository
         uses: actions/checkout@v5
 
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Generate profile SVGs
+      - name: Generate Developer Activity Monitor
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: ${{ github.repository_owner }}
-          PROFILE_SUBTITLE: "AI & Data Science @ Kongu Engineering College"
         run: python3 scripts/generate_profile.py
 
-      - name: Commit generated SVGs
+      - name: Commit generated assets
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add assets/ README.md
+          git add assets/activity-monitor.svg profile-3d-contrib/
 
           if git diff --cached --quiet; then
-            echo "No profile SVG changes."
+            echo "No contribution activity changes."
           else
-            git commit -m "chore: update animated profile SVGs"
+            git commit -m "chore: update real GitHub contribution activity"
             git push
           fi

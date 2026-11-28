@@ -1,68 +1,82 @@
-<div align="center">
+### MATHANKUMAR K
+`AI & Data Science` · `Kongu Engineering College (2024 – Present)`
 
-<a href="https://github.com/MATHANK-074">
-  <img src="./assets/header-card.svg" alt="MATHANKUMAR K Profile Header" width="100%" />
-</a>
+```text
+ROLE       AI Engineer / MERN Stack Developer
+FOCUS      Machine Learning • Deep Learning • Computer Vision • Full Stack
+STACK      Python • TensorFlow • PyTorch • React • Node.js • FastAPI
+STATUS     Open to Internships & Collaborations
+LOCATION   India
+```
 
-<br />
-
-<!-- PROJECTS:START -->
-<a href="https://github.com/MATHANK-074?tab=repositories">
-  <img src="./assets/projects-header.svg" alt="Starred Projects List" width="100%" />
-</a>
-<br />
-<a href="https://github.com/MATHANK-074/personal-taslkremainder-whatsapp-calender-gmail-etc"><img src="./assets/project-0.svg" alt="personal-taslkremainder-whatsapp-calender-gmail-etc" width="49%" /></a> <a href="https://github.com/MATHANK-074/REAL_TIME_HEALTHCARE_ANALYSIS_IN_RURAL_CLINICS"><img src="./assets/project-1.svg" alt="REAL_TIME_HEALTHCARE_ANALYSIS_IN_RURAL_CLINICS" width="49%" /></a>
-<br />
-<a href="https://github.com/MATHANK-074/CROP-CARE-CREW"><img src="./assets/project-2.svg" alt="CROP-CARE-CREW" width="49%" /></a> <a href="https://github.com/MATHANK-074/AI41-PREDITIVE-MAINTENANCE-KNOWLEDGE-COPILOT"><img src="./assets/project-3.svg" alt="AI41-PREDITIVE-MAINTENANCE-KNOWLEDGE-COPILOT" width="49%" /></a>
-<br />
-<a href="https://github.com/MATHANK-074/VisionWeld-AI"><img src="./assets/project-4.svg" alt="VisionWeld-AI" width="49%" /></a>
-<!-- PROJECTS:END -->
-
-<br />
-
-<img src="./assets/rocket-contrib.svg" alt="Animated Rocket Contribution Graph" width="100%" />
-
-<br />
-
-<img src="./assets/profile-signal.svg" alt="Live GitHub Profile Signal" width="100%" />
-
-</div>
+[GitHub](https://github.com/MATHANK-074) · [LinkedIn](https://www.linkedin.com/in/mathankumar-k-438834348/) · [mathankumark.28aid@gmail.com](mailto:mathankumark.28aid@gmail.com)
 
 ---
 
-### About
+#### About
 
-Pre-final-year B.Tech student in Artificial Intelligence & Data Science at Kongu Engineering College. I build machine learning, computer vision, and full-stack applications with Python, TensorFlow, PyTorch, React, and Node.js.
-
-### Technical Stack
-
-| Area | Technologies |
-| :--- | :--- |
-| **Languages** | Python, Java, JavaScript |
-| **AI & Vision** | TensorFlow, PyTorch, OpenCV |
-| **Web & APIs** | React, Next.js, Node.js, Express, Tailwind CSS |
-| **Databases** | PostgreSQL, MongoDB, MySQL, Redis, SQLite |
-| **Cloud & DevOps** | Docker, Kubernetes, AWS, Google Cloud, Azure, Git |
-
-### Selected Work
-
-- **AI Task Manager** — Full-stack task automation system built with React, Node.js, Gmail API, Google Calendar API, and WhatsApp API, supporting voice-based task creation and scheduled reminders.
-- **Healthcare Cybersecurity System** — Multimodal authentication pipeline using OpenCV and TensorFlow (face and voice verification) paired with role-based access control for patient records.
-
-### Education
-
-- **Kongu Engineering College** — B.Tech, Artificial Intelligence & Data Science *(2024 – Present · CGPA 7.8)*
-- **P A Vidya Bhavan Higher Secondary School** — Higher Secondary *(2024)*
+Pre-final-year Artificial Intelligence and Data Science student with hands-on experience in Machine Learning, Deep Learning, Computer Vision, and Full Stack Development. I build AI applications and full-stack systems using Python, TensorFlow, PyTorch, React, Node.js, and FastAPI, focusing on practical intelligent systems that solve real-world problems.
 
 ---
+
+#### Activity Monitor
 
 <p align="center">
-  <a href="https://linkedin.com/in/mathankumar-k-438834348">LinkedIn</a> ·
-  <a href="mailto:mathankumark.28aid@gmail.com">mathankumark.28aid@gmail.com</a>
+  <img src="./assets/activity-monitor.svg" alt="GitHub Developer Activity Monitor" width="100%" />
 </p>
 
-<div align="center">
-  <a href="https://github.com/MATHANK-074">
-    <img src="./assets/footer-card.svg" alt="GitHub @mathank-074" width="100%" />
-  </a>
-</div>
+<details>
+<summary><code>3D Contribution Profile (github-profile-3d-contrib)</code></summary>
+<br />
+<p align="center">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="Real GitHub 3D contribution graph" width="100%" />
+</p>
+</details>
+
+---
+
+#### Selected Projects
+
+```text
+01 / CROP-CARE-CREW
+```
+Smart livestock and farm intelligence platform.  
+`MERN` · `FastAPI` · `Machine Learning` · `Tailwind` · `Vite` — [Repository](https://github.com/MATHANK-074/CROP-CARE-CREW)
+
+```text
+02 / AI VISION WELD
+```
+Computer vision based weld inspection system.  
+`Python` · `OpenCV` · `Deep Learning` · `Computer Vision` — [Repository](https://github.com/MATHANK-074/VisionWeld-AI)
+
+```text
+03 / HEALTHCARE CYBERSECURITY SYSTEM
+```
+Multimodal healthcare authentication with face and voice verification and role-based access control.  
+`OpenCV` · `TensorFlow` · `RBAC`
+
+```text
+04 / SMART FARMING ASSISTANT
+```
+AI-powered agriculture assistant for crop recommendation, plant disease detection, fertilizer recommendation, pest management, and ESP32 sensor integration.  
+`Python` · `Machine Learning` · `Computer Vision` · `ESP32`
+
+---
+
+#### Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| `AI / ML` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="18" height="18" align="absmiddle" /> Python · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" width="18" height="18" align="absmiddle" /> TensorFlow · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="18" height="18" align="absmiddle" /> PyTorch · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="18" height="18" align="absmiddle" /> OpenCV |
+| `Frontend` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="18" height="18" align="absmiddle" /> React · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="18" height="18" align="absmiddle" /> HTML · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="18" height="18" align="absmiddle" /> CSS · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="18" height="18" align="absmiddle" /> Tailwind |
+| `Backend` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="18" height="18" align="absmiddle" /> Node.js · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="18" height="18" align="absmiddle" /> Express · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="18" height="18" align="absmiddle" /> FastAPI |
+| `Database` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="18" height="18" align="absmiddle" /> MongoDB · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="18" height="18" align="absmiddle" /> MySQL · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="18" height="18" align="absmiddle" /> PostgreSQL |
+| `Tools` | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="18" height="18" align="absmiddle" /> Git · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="18" height="18" align="absmiddle" /> GitHub · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="18" height="18" align="absmiddle" /> Docker · <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="18" height="18" align="absmiddle" /> VS Code |
+
+---
+
+#### Stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=MATHANK-074&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</p>
