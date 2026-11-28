@@ -398,10 +398,12 @@ def render_header_card(user: dict, subtitle: str, avatar_uri: str | None) -> str
 def render_projects_card(user: dict) -> str:
     width, height = 860, 266
     repos = [r for r in user.get("repositories", {}).get("nodes", []) if not r.get("isPrivate")]
-    # Prioritize repos with stars or most recently updated, excluding the profile repo itself if others exist
+    # Prioritize most-starred repos, breaking ties by most recently updated
     login_lower = user.get("login", USERNAME_DEFAULT).lower()
     non_profile = [r for r in repos if r.get("name", "").lower() != login_lower]
-    featured = (non_profile or repos)[:2]
+    pool = non_profile or repos
+    pool.sort(key=lambda r: (int(r.get("stargazerCount", 0)), r.get("updatedAt", "")), reverse=True)
+    featured = pool[:2]
 
     subcards = []
     for idx, repo in enumerate(featured):
