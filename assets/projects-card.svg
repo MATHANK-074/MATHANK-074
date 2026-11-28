@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="266" viewBox="0 0 860 266" role="img" aria-label="Featured projects list">
+  <defs>
+    <linearGradient id="prj-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b111e"/>
+      <stop offset="50%" stop-color="#0d1322"/>
+      <stop offset="100%" stop-color="#0b101b"/>
+    </linearGradient>
+    <radialGradient id="prj-glow-blue" cx="18%" cy="15%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prj-glow-green" cx="72%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="prj-glow-purple" cx="62%" cy="95%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="prj-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#475569" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="264" rx="16" fill="url(#prj-bg)" stroke="url(#prj-border)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="858" height="264" rx="16" fill="url(#prj-glow-blue)"/>
+  <rect x="1" y="1" width="858" height="264" rx="16" fill="url(#prj-glow-green)"/>
+  <rect x="1" y="1" width="858" height="264" rx="16" fill="url(#prj-glow-purple)"/>
+  <rect x="14" y="14" width="832" height="238" rx="12" fill="#090e18" fill-opacity="0.55" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <text x="34" y="42" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8">PROJECTS.LIST</text>
+  <text x="168" y="42" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">./projects.sh --all</text>
+  <text x="826" y="42" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">2 projects</text>
+
+  <!-- Project 1 -->
+  <g>
+    <rect x="30" y="64" width="392" height="168" rx="12" fill="#0b1322" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
+    <line x1="30" y1="92" x2="422" y2="92" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="44" cy="78" r="2.2" fill="#475569"/>
+    <text x="54" y="82" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">CROP-CARE-CREW</text>
+    <circle cx="408" cy="78" r="3" fill="#22c55e"/>
+
+    <text x="48" y="126" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">CROP-CARE-CREW</text>
+    <text x="48" y="148" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">No description provided.</text>
+
+    <rect x="48" y="170" width="92" height="22" rx="11" fill="#111c30" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="94" y="185" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">JavaScript</text>
+
+    <text x="48" y="214" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">1</tspan>   <tspan fill="#64748b">updated 2m ago</tspan></text>
+
+    <circle cx="362" cy="164" r="20" fill="none" stroke="#1e293b" stroke-width="5"/>
+    <circle cx="362" cy="164" r="20" fill="none" stroke="#f1e05a" stroke-width="5" stroke-dasharray="96.8 28.9" stroke-linecap="round" transform="rotate(-90 362 164)"/>
+    <text x="362" y="168" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">77%</text>
+  </g>
+
+  <!-- Project 2 -->
+  <g>
+    <rect x="438" y="64" width="392" height="168" rx="12" fill="#0b1322" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
+    <line x1="438" y1="92" x2="830" y2="92" stroke="#1e293b" stroke-width="1"/>
+    <circle cx="452" cy="78" r="2.2" fill="#475569"/>
+    <text x="462" y="82" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">REAL_TIME_HEALTHCARE_AN...</text>
+    <circle cx="816" cy="78" r="3" fill="#22c55e"/>
+
+    <text x="456" y="126" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">REAL_TIME_HEALTHCARE...</text>
+    <text x="456" y="148" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">No description provided.</text>
+
+    <rect x="456" y="170" width="92" height="22" rx="11" fill="#111c30" stroke="#1e3a5f" stroke-width="1"/>
+    <text x="502" y="185" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">JavaScript</text>
+
+    <text x="456" y="214" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">1</tspan>   <tspan fill="#64748b">updated 22h ago</tspan></text>
+
+    <circle cx="770" cy="164" r="20" fill="none" stroke="#1e293b" stroke-width="5"/>
+    <circle cx="770" cy="164" r="20" fill="none" stroke="#f1e05a" stroke-width="5" stroke-dasharray="69.1 56.5" stroke-linecap="round" transform="rotate(-90 770 164)"/>
+    <text x="770" y="168" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">55%</text>
+  </g>
+</svg>
