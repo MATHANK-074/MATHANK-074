@@ -26,10 +26,43 @@
 
 <img src="./assets/profile-signal.svg" alt="Live GitHub Profile Signal" width="100%" />
 
-<br />
+</div>
 
-<a href="https://github.com/MATHANK-074">
-  <img src="./assets/footer-card.svg" alt="GitHub @mathank-074" width="100%" />
-</a>
+---
 
+### About
+
+Pre-final-year B.Tech student in Artificial Intelligence & Data Science at Kongu Engineering College. I build machine learning, computer vision, and full-stack applications with Python, TensorFlow, PyTorch, React, and Node.js.
+
+### Technical Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python, Java, JavaScript |
+| **AI & Vision** | TensorFlow, PyTorch, OpenCV |
+| **Web & APIs** | React, Next.js, Node.js, Express, Tailwind CSS |
+| **Databases** | PostgreSQL, MongoDB, MySQL, Redis, SQLite |
+| **Cloud & DevOps** | Docker, Kubernetes, AWS, Google Cloud, Azure, Git |
+
+### Selected Work
+
+- **AI Task Manager** — Full-stack task automation system built with React, Node.js, Gmail API, Google Calendar API, and WhatsApp API, supporting voice-based task creation and scheduled reminders.
+- **Healthcare Cybersecurity System** — Multimodal authentication pipeline using OpenCV and TensorFlow (face and voice verification) paired with role-based access control for patient records.
+
+### Education
+
+- **Kongu Engineering College** — B.Tech, Artificial Intelligence & Data Science *(2024 – Present · CGPA 7.8)*
+- **P A Vidya Bhavan Higher Secondary School** — Higher Secondary *(2024)*
+
+---
+
+<p align="center">
+  <a href="https://linkedin.com/in/mathankumar-k-438834348">LinkedIn</a> ·
+  <a href="mailto:mathankumark.28aid@gmail.com">mathankumark.28aid@gmail.com</a>
+</p>
+
+<div align="center">
+  <a href="https://github.com/MATHANK-074">
+    <img src="./assets/footer-card.svg" alt="GitHub @mathank-074" width="100%" />
+  </a>
 </div>
