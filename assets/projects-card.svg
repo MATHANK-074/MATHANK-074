@@ -40,42 +40,42 @@
     <rect x="30" y="64" width="392" height="168" rx="12" fill="#0b1322" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
     <line x1="30" y1="92" x2="422" y2="92" stroke="#1e293b" stroke-width="1"/>
     <circle cx="44" cy="78" r="2.2" fill="#475569"/>
-    <text x="54" y="82" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">macos-portfolio</text>
+    <text x="54" y="82" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">personal-taslkremainder-w...</text>
     <circle cx="408" cy="78" r="3" fill="#22c55e"/>
 
-    <text x="48" y="126" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">macos-portfolio</text>
+    <text x="48" y="126" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">personal-taslkremain...</text>
     <text x="48" y="148" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">No description provided.</text>
 
     <rect x="48" y="170" width="92" height="22" rx="11" fill="#111c30" stroke="#1e3a5f" stroke-width="1"/>
     <text x="94.0" y="185" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">JavaScript</text>
 
-    <text x="48" y="214" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">0</tspan>   <tspan fill="#64748b">updated 18h ago</tspan></text>
+    <text x="48" y="214" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">1</tspan>   <tspan fill="#64748b">updated 1mo ago</tspan></text>
 
     <circle cx="362" cy="164" r="20" fill="none" stroke="#1e293b" stroke-width="5"/>
     <circle cx="362" cy="164" r="20" fill="none" stroke="#f1e05a" stroke-width="5"
-            stroke-dasharray="121.9 3.8" stroke-linecap="round"
+            stroke-dasharray="94.2 31.4" stroke-linecap="round"
             transform="rotate(-90 362 164)"/>
-    <text x="362" y="168" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">97%</text>
+    <text x="362" y="168" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">75%</text>
   </g>
   <g>
     <rect x="438" y="64" width="392" height="168" rx="12" fill="#0b1322" fill-opacity="0.88" stroke="#334155" stroke-opacity="0.7" stroke-width="1"/>
     <line x1="438" y1="92" x2="830" y2="92" stroke="#1e293b" stroke-width="1"/>
     <circle cx="452" cy="78" r="2.2" fill="#475569"/>
-    <text x="462" y="82" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">space-rocket-contribution</text>
+    <text x="462" y="82" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">REAL_TIME_HEALTHCARE_ANAL...</text>
     <circle cx="816" cy="78" r="3" fill="#22c55e"/>
 
-    <text x="456" y="126" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">space-rocket-contrib...</text>
+    <text x="456" y="126" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="14" font-weight="800">REAL_TIME_HEALTHCARE...</text>
     <text x="456" y="148" fill="#64748b" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">No description provided.</text>
 
     <rect x="456" y="170" width="92" height="22" rx="11" fill="#111c30" stroke="#1e3a5f" stroke-width="1"/>
     <text x="502.0" y="185" text-anchor="middle" fill="#60a5fa" font-family="Segoe UI, Ubuntu, sans-serif" font-size="10.5" font-weight="600">JavaScript</text>
 
-    <text x="456" y="214" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">0</tspan>   <tspan fill="#64748b">updated 16d ago</tspan></text>
+    <text x="456" y="214" fill="#facc15" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">★ <tspan fill="#cbd5e1">1</tspan>   <tspan fill="#64748b">updated 1mo ago</tspan></text>
 
     <circle cx="770" cy="164" r="20" fill="none" stroke="#1e293b" stroke-width="5"/>
     <circle cx="770" cy="164" r="20" fill="none" stroke="#f1e05a" stroke-width="5"
-            stroke-dasharray="125.7 0.0" stroke-linecap="round"
+            stroke-dasharray="69.1 56.5" stroke-linecap="round"
             transform="rotate(-90 770 164)"/>
-    <text x="770" y="168" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">100%</text>
+    <text x="770" y="168" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11" font-weight="700">55%</text>
   </g>
 </svg>
