@@ -14,12 +14,7 @@
 <!-- <p align="center">
   <img src="https://www.gitskins.com/api/section/stack?username=mathank-074&theme=github-dark&mode=dark" alt="Top Languages" />
 </p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=mathank-074&theme=github-dark&mode=dark" alt="MATHANKUMAR's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=mathank-074&theme=github-dark&mode=dark" alt="mathank-074's Activity Graph" />
-</p>
+<
 
 ## 🛠️ Languages & Tools
 > ## Programming Languages
@@ -76,12 +71,17 @@
 
 ## Experience
 
-**Education**
+> ## Education
 
-- B.Tech CGPA - 7.8 Artificial Intelligence and Data Science — Kongu Engineering College (09/2024 – Present)
+- B.Tech  Artificial Intelligence and Data Science — Kongu Engineering College (09/2024 – Present)
 - Higher Secondary School — P A vidya bhavan Higher Secondary school (04/2024)
 
-**Projects**
+> ## Projects
 
-- **AI Task Manager** — Developed an AI-powered task management system using React, Node.js, Gmail API, Google Calendar API, and WhatsApp API Automated reminders through Gmail and WhatsApp notifications Implemented voice-based task creation and
-- **Healthcare Cybersecurity System** — Developed face and voice authentication using OpenCV and TensorFlow Implemented RBAC for secure patient record access Enhanced authentication security using multimodal verification
+- **CROP-CARE-CREW** — Developed a smart livestock and farm intelligence platform using MERN Stack and FastAPI. Implemented livestock management, milk production tracking, reproduction management, medical records, and feed inventory. Integrated machine learning for farm intelligence and recommendations.
+
+- **AI Vision Weld** — Developed a computer vision system for detecting and analyzing welding defects using deep learning and OpenCV. Implemented image-based defect detection and automated visual inspection to improve welding quality and reduce manual inspection.
+
+- **Smart Farming Assistant** — Developed an AI-powered agriculture system for crop recommendation, disease detection, fertilizer and pesticide guidance, and pest management. Integrated ESP32-based sensors for real-time soil and environmental monitoring with offline AI capabilities.
+
+- **Healthcare Cybersecurity System** — Developed a healthcare security system using face and voice authentication with OpenCV and TensorFlow. Implemented role-based access control (RBAC) to protect patient records and enhanced authentication using multimodal verification.
