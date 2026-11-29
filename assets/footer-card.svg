@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="88" viewBox="0 0 860 88" role="img" aria-label="GitHub profile link">
+  
   <defs>
     <linearGradient id="ftr-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b111e"/>
@@ -23,7 +24,7 @@
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
-
+  
   <rect x="1" y="1" width="858" height="86" rx="16" fill="url(#ftr-bg)" stroke="url(#ftr-border)" stroke-width="1.2"/>
   <rect x="1" y="1" width="858" height="86" rx="16" fill="url(#ftr-glow-blue)"/>
   <rect x="1" y="1" width="858" height="86" rx="16" fill="url(#ftr-glow-green)"/>

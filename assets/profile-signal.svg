@@ -1,4 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="198" viewBox="0 0 860 198" role="img" aria-label="Profile signal stats">
+  
   <defs>
     <linearGradient id="sig-bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b111e"/>
@@ -23,7 +24,7 @@
       <stop offset="100%" stop-color="#a855f7" stop-opacity="0.45"/>
     </linearGradient>
   </defs>
-
+  
   <rect x="1" y="1" width="858" height="196" rx="16" fill="url(#sig-bg)" stroke="url(#sig-border)" stroke-width="1.2"/>
   <rect x="1" y="1" width="858" height="196" rx="16" fill="url(#sig-glow-blue)"/>
   <rect x="1" y="1" width="858" height="196" rx="16" fill="url(#sig-glow-green)"/>
@@ -34,6 +35,7 @@
   <text x="34" y="48" fill="#f8fafc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="22" font-weight="800">Profile Signal</text>
   <text x="34" y="68" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="12">Live GitHub stats • Updated daily</text>
 
+  
   <g>
     <rect x="32" y="82" width="186" height="86" rx="12" fill="#0b1322" fill-opacity="0.85" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
     <text x="48" y="106" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Stars</text>
@@ -41,28 +43,25 @@
     <rect x="48" y="150" width="154" height="4" rx="2" fill="#1e293b"/>
     <rect x="48" y="150" width="77" height="4" rx="2" fill="#60a5fa"/>
   </g>
-
   <g>
     <rect x="233" y="82" width="186" height="86" rx="12" fill="#0b1322" fill-opacity="0.85" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
     <text x="249" y="106" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Contributions</text>
-    <text x="249" y="138" fill="#22d3ee" font-family="Segoe UI, Ubuntu, sans-serif" font-size="24" font-weight="800">298</text>
+    <text x="249" y="138" fill="#22d3ee" font-family="Segoe UI, Ubuntu, sans-serif" font-size="24" font-weight="800">300</text>
     <rect x="249" y="150" width="154" height="4" rx="2" fill="#1e293b"/>
-    <rect x="249" y="150" width="124" height="4" rx="2" fill="#22d3ee"/>
+    <rect x="249" y="150" width="92" height="4" rx="2" fill="#22d3ee"/>
   </g>
-
   <g>
     <rect x="434" y="82" width="186" height="86" rx="12" fill="#0b1322" fill-opacity="0.85" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
     <text x="450" y="106" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Repos</text>
     <text x="450" y="138" fill="#c084fc" font-family="Segoe UI, Ubuntu, sans-serif" font-size="24" font-weight="800">19</text>
     <rect x="450" y="150" width="154" height="4" rx="2" fill="#1e293b"/>
-    <rect x="450" y="150" width="88" height="4" rx="2" fill="#c084fc"/>
+    <rect x="450" y="150" width="87" height="4" rx="2" fill="#c084fc"/>
   </g>
-
   <g>
     <rect x="635" y="82" width="186" height="86" rx="12" fill="#0b1322" fill-opacity="0.85" stroke="#334155" stroke-opacity="0.65" stroke-width="1"/>
     <text x="651" y="106" fill="#94a3b8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="11">Followers</text>
     <text x="651" y="138" fill="#4ade80" font-family="Segoe UI, Ubuntu, sans-serif" font-size="24" font-weight="800">0</text>
     <rect x="651" y="150" width="154" height="4" rx="2" fill="#1e293b"/>
-    <rect x="651" y="150" width="12" height="4" rx="2" fill="#4ade80"/>
+    <rect x="651" y="150" width="9" height="4" rx="2" fill="#4ade80"/>
   </g>
 </svg>
